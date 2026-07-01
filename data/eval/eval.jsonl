@@ -1,0 +1,1 @@
+{"instruction": "Show a producer-consumer queue with two workers", "output": "```mermaid\nflowchart LR\n    P1[Producer 1] -->|push| Q[(Queue)]\n    P2[Producer 2] -->|push| Q\n    Q -->|pop| W1[Worker 1]\n    Q -->|pop| W2[Worker 2]\n```"}
